@@ -17,3 +17,8 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Extends user class with admin permissions | |
+
+## **Attendee**
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Extends user class with admin permissions | |
