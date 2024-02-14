@@ -22,5 +22,3 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Extends user class with admin permissions | |
-
-asddfda
