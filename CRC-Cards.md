@@ -5,7 +5,7 @@
 |------------------|---------------|
 | Base class for users | |
 | Holds permission levels | |
-| Permissions (enum): Attendee = 0, Organizer = 1, Admin = 2 | |
+| Admin field is true if admin, false if not | |
 | Default permission is Attendee | |
 
 ## **Organizer**
