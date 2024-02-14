@@ -1,4 +1,4 @@
-User
+## **User**
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Base class for users | |
