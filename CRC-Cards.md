@@ -16,6 +16,13 @@
 |------------------|---------------|
 | Adds a User to the list of users and updates UserDB and 
 
+## **UserProfile**
+| Responsibilities | Collaborators |
+|--------------------------------------------------|---------------|
+| Manage user profile information | User |
+| Upload, update, and remove profile pictures | User |
+| Generate deterministic profile images | User |
+| Allow users to update contact information | User |
 
 ## **UserDB**
 | Responsibilities | Collaborators |
@@ -49,9 +56,7 @@
 | Contains one event | |
 | Can manage the event | |
 
-
-
-## **Event**
+# **Event**
 | Responsibilities | Collaborators |
 |--------------------------------------------------|--------------------------|
 | Manage event details | EventDetails |
@@ -110,13 +115,6 @@
 | Provide geolocation-based event verification | User, Event |
 | Display map of user check-ins for organizers | Event, User |
 
-## **UserProfile**
-| Responsibilities | Collaborators |
-|--------------------------------------------------|---------------|
-| Manage user profile information | User |
-| Upload, update, and remove profile pictures | User |
-| Generate deterministic profile images | User |
-| Allow users to update contact information | User |
 
 ## **AdminControl**
 | Responsibilities | Collaborators |
