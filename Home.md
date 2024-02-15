@@ -1,13 +1,27 @@
-Welcome to the ScanPal wiki!
+## Welcome to the ScanPal wiki!
 
-Team Members:
+**Project Project Description**
 
-- 
-- 
-- 
-- 
-- 
-- 
+We are creating an event management system where attendees check in using QR codes on their mobile devices. Organizers can track attendance, manage event details, and send notifications.
 
-CRC Cards
-UI Mockups
+# **Members:**
+| CCID| Github Username|
+|------------------|---------------|
+|sahi2 | adviislam10 |
+| jweston | rustyRustacean |
+| nandan | Nandan-18 |
+| sclemen1 | Sundance636 |
+| yifeng15 | yifeng15 |
+
+# Meetings:
+- [Meeting 1](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-1:-Feb-10th)
+- [Meeting 2](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-2:-Feb-13th)
+- [Meeting 3](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-3:-Feb-13th)
+
+# Project Milestones
++ Part 1:
+    + [team.txt](https://github.com/CMPUT301W24T30/ScanPal/blob/main/doc/team.txt)
++ Part 2:
+    + [Product Backlog](https://github.com/CMPUT301W24T30/ScanPal/issues)
+    + [User Interface Mock up and Storyboard Sequence](https://github.com/CMPUT301W24T30/ScanPal/wiki/Figma-UI-Mockup)
+    + [Object-Oriented Analysis (CRC Cards)](https://github.com/CMPUT301W24T30/ScanPal/wiki/CRC-Cards)
