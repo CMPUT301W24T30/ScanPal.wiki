@@ -225,5 +225,5 @@
 
 | Responsibilities                            | Collaborators |
 |---------------------------------------------|---------------|
-| Handle success callback for user updates   |               |
-| Handle error callback for user updates     | Exception     |
+| Handle success callback for user updates   | Exception              |
+| Handle error callback for user updates     |      |
