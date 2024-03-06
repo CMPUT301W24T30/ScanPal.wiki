@@ -1,4 +1,4 @@
-# **AddEventFragment**
+## **AddEventFragment**
 | Responsibilities                                           | Collaborators                                    |
 |------------------------------------------------------------|--------------------------------------------------|
 | Display UI for adding a new event to the database          | EventController  |
@@ -30,7 +30,7 @@
 | Get and set the location of the attendee's check-in   |               |
 | Get and set the ID of the attendee                    |               |
 
-# **AttendeeController**
+## **AttendeeController**
 | Responsibilities                                      | Collaborators |
 |-------------------------------------------------------|---------------|
 | Manage operations related to attendee management in a Firestore database | FirebaseFirestore |
@@ -38,7 +38,7 @@
 | Add a new attendee to the Firestore database          |               |
 
 
-# **EditEventFragment**
+## **EditEventFragment**
 | Responsibilities                                           | Collaborators                                    |
 |------------------------------------------------------------|--------------------------------------------------|
 | Display UI for editing existing events in the database     | EventController  |
@@ -78,7 +78,7 @@
 | Manage event QR code for attendee check-in            |               |
 | Manage event poster URI                               |               |
 
-# **EventController**
+## **EventController**
 | Responsibilities                                      | Collaborators |
 |-------------------------------------------------------|---------------|
 | Manage operations related to events in Firestore      | Event, User, Attendee |
@@ -89,7 +89,7 @@
 | Edit an existing event in the database                |  View |
 | Fetch the organizer of an event by reference          | DocumentReference, UserFetchCallback |
 
-# **EventDetailsFragment**
+## **EventDetailsFragment**
 | Responsibilities                                      | Collaborators |
 |-------------------------------------------------------|---------------|
 | Display details of an event                           | Event, User, UserController , Glide |
@@ -99,7 +99,7 @@
 | Implement editing of event details                    | UserFetchCallback |
 
 
-# **EventFetchByUserCallback**
+## **EventFetchByUserCallback**
 
 | Responsibilities                                | Collaborators               |
 |-------------------------------------------------|-----------------------------|
@@ -107,7 +107,7 @@
 | Handle errors occurring during retrieval process | Exception                   |
 
 
-# **EventFetchCallback**
+## **EventFetchCallback**
 
 | Responsibilities                                    | Collaborators |
 |-----------------------------------------------------|---------------|
@@ -115,7 +115,7 @@
 | Handle errors occurring during retrieval process     | Exception     |
 
 
-# **EventPageFragment**
+## **EventPageFragment**
 | Responsibilities                                  | Collaborators                           |
 |---------------------------------------------------|-----------------------------------------|
 | Display list of events                            | ListView, ArrayAdapter  |
@@ -126,7 +126,7 @@
 | Navigate to add event page when addEventButton is clicked | NavController  |
 
 
-# **ImageController**
+## **ImageController**
 
 | Responsibilities                                     | Collaborators                                |
 |------------------------------------------------------|----------------------------------------------|
@@ -138,7 +138,7 @@
 | Handle failed image retrieval operations             |                             |
 
 
-# **MainActivity**
+## **MainActivity**
 
 | Responsibilities                          | Collaborators                 |
 |-------------------------------------------|-------------------------------|
@@ -148,7 +148,7 @@
 | Create the main activity                 |              |
 
 
-# **ProfileFragment**
+## **ProfileFragment**
 
 | Responsibilities                                       | Collaborators                              |
 |--------------------------------------------------------|--------------------------------------------|
@@ -159,7 +159,7 @@
 
 
 
-# **QrCodeController**
+## **QrCodeController**
 
 | Responsibilities                                        | Collaborators                  |
 |---------------------------------------------------------|--------------------------------|
@@ -167,7 +167,7 @@
 | Convert Bitmap to byte array for storage or transmission| ByteArrayOutputStream, Bitmap |
 
 
-# **RoleSelectFragment**
+## **RoleSelectFragment**
 | Responsibilities                                 | Collaborators                 |
 |--------------------------------------------------|--------------------------------|
 | Control user role selection screen               | FirebaseFirestore, NavController, Toast |
@@ -175,7 +175,7 @@
 
 
 
-# **SignupFragment**
+## **SignupFragment**
 | Responsibilities                               | Collaborators                          |
 |------------------------------------------------|----------------------------------------|
 | Control user sign up screen                    | FirebaseFirestore, Toast |
@@ -191,13 +191,13 @@
 | Determine user's administrator status                |               |
 | Generate a default profile photo URL based on the username using Gravatar's service |               |
 
-# **UserAddCallback**
+## **UserAddCallback**
 | Responsibilities                  | Collaborators |
 |-----------------------------------|---------------|
 | Handle successful user add operation |               |
 | Handle error during user add operation |
 
-# **UserController**
+## **UserController**
 
 | Responsibilities                                      | Collaborators |
 |-------------------------------------------------------|---------------|
@@ -208,121 +208,22 @@
 | Check if a username already exists in the Firestore database | FirebaseFirestore, DocumentReference |
 | Retrieve the stored username from internal storage | ObjectInputStream, Context |
 
-# **UserFetchCallback**
+## **UserFetchCallback**
 | Responsibilities                                      | Collaborators |
 |-------------------------------------------------------|---------------|
 | Handle success callback for user fetch operations     | User |
 | Handle error callback for user fetch operations       | Exception |
 
-# **UsernameCheckCallback**
+## **UsernameCheckCallback**
 
 | Responsibilities                                      | Collaborators |
 |-------------------------------------------------------|---------------|
 | Handle username taken status callback                 | boolean       |
 | Handle error callback for username check operations   | Exception     |
 
-# **UserUpdateCallback**
+## **UserUpdateCallback**
 
 | Responsibilities                            | Collaborators |
 |---------------------------------------------|---------------|
 | Handle success callback for user updates   |               |
 | Handle error callback for user updates     | Exception     |
-
-
-## Deprecated/Redundant (Will remove these once done editing)
-
-# **AddEditEventFragment**
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Base class for users | |
-| Admin field is true if admin, false if not | |
-| Contains user profile data | |
-
-## **UserProfile**
-| Responsibilities | Collaborators |
-|--------------------------------------------------|---------------|
-| Manage user profile information | User |
-| Upload, update, and remove profile pictures | User |
-| Generate deterministic profile images | User |
-| Allow users to update contact information | User |
-
-## **UserDB**
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Update the values of a user in the Firebase Firestore database  | UserController |
-| Read the values of a user in the Firebase Firestore database | UserDBConnector |
-| Delete a User in the firebase firebase database| User  |
-
-## **UserDBConnector**
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Connects to the Firebase Firestore database | UserDB |
-
-## **UserDBController**
-|Responsibilities | Collaborators |
-|------------------|---------------|
-| Adds a User to the FireStore UserDB | UserDB |
-
-## **Organizer**
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Extends user class| |
-| Contains one event | |
-| Can manage the event | |
-
-## **EventDB**
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Update the values of an Event in the Firebase Firestore database  |  EventDBConnector |
-| Read the values of an Event in the Firebase Firestore database | Event |
-| Delete an Event in the firebase firebase database| |
-
-## **EventDBConnector**
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Connects to the Firebase Firestore database | EventDB |
-
-## **NotificationService**
-| Responsibilities | Collaborators |
-|-------------------------------------------|---------------|
-| Send notifications to attendees | User, Event |
-| Manage subscription to notifications | User |
-| Handle push notifications for updates | User, Event |
-
-## **AttendanceTracker**
-| Responsibilities | Collaborators |
-|---------------------------------------------|---------------|
-| Track real-time attendance at events | Event, User |
-| Alert organizers about attendance milestones| Event, NotificationService |
-| Maintain historical attendance data | Event, User |
-
-## **GeolocationService**
-| Responsibilities | Collaborators |
-|---------------------------------------------------|---------------|
-| Track geolocation data for event check-ins | User, Event |
-| Provide geolocation-based event verification | User, Event |
-| Display map of user check-ins for organizers | Event, User |
-
-## **AdminControl**
-| Responsibilities | Collaborators |
-|---------------------------------------------|------------------------|
-| Remove events, profiles, and images | Event, UserProfile, EventPoster |
-| Browse events, profiles, and images | Event, UserProfile, EventPoster |
-
-## **EventDetails**
-| Responsibilities | Collaborators |
-|------------------------------------------------|---------------|
-| Provide event details and announcements | Event, NotificationService |
-| Manage updates to event information | Event |
-
-## **EventsDB**
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| store event objects into firebase database | EventsBDconnector
-| updates event objects into firebase database | events
-| deletes event objects into firebase database
-
-## **Images**
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Store URLs to all images present in the app | Administrator  |
