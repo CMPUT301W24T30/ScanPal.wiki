@@ -3,20 +3,16 @@
 - [X] Sunday
 - [X] Logan
 - [X] Nandan
-- [X] Advi
+- [ ] Advi
 - [ ] Yifeng
 - [X] Jeff
 
 ## Planned work
-+ Set up the Inital Android Studio project in main
-+ Set up firebase integration to project
-+ Continue working towards completing project part 3
-+ Start assigning tasks
-+ Decompose user stories into more manageble tasks
++ Discussing how to handle attendees
++ Updates on what everyone is working on
++ Planning how the deliverables that are left will get done
 
 
 ## Results
-+ Created the initial Android Studio project and merged to main
-+ Added a firestore database to the project and merged to main
-+ created skeleton code to the inital project to build off of 
-+ decomposed some user stories to make them more self contained issues
++ Finished Discussing and agreed upon implementation specifications
++ Divided Up left over deliverables
