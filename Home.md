@@ -28,7 +28,7 @@ We are creating an event management system where attendees check in using QR cod
     + [User Interface Mock up and Storyboard Sequence](https://github.com/CMPUT301W24T30/ScanPal/wiki/Figma-UI-Mockup)
     + [Object-Oriented Analysis (CRC Cards)](https://github.com/CMPUT301W24T30/ScanPal/wiki/CRC-Cards-(Part-2))
 + Part 3:
-    +
+    + [Initial Product Backlog](https://github.com/orgs/CMPUT301W24T30/projects/1)
     + [User Interface Mock up and Storyboard Sequence]
     + [Object-Oriented Analysis (CRC Cards)](https://github.com/CMPUT301W24T30/ScanPal/wiki/CRC-Cards-(Part-3))
 
