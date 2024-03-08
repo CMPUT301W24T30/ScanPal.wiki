@@ -30,12 +30,43 @@
 | Get and set the location of the attendee's check-in   |               |
 | Get and set the ID of the attendee                    |               |
 
+
+## **AttendeeAddCallback**
+
+| Responsibilities                                 | Collaborators |
+|--------------------------------------------------|---------------|
+| Define a callback method for successful addition of an attendee | Attendee      |
+| Define a callback method for handling errors during attendee addition | Exception     |
+
 ## **AttendeeController**
 | Responsibilities                                      | Collaborators |
 |-------------------------------------------------------|---------------|
 | Manage operations related to attendee management in a Firestore database | FirebaseFirestore |
 | Get the instance of the Firestore database            | Attendee      |
 | Add a new attendee to the Firestore database          |               |
+
+## **AttendeeFetchCallback**
+
+| Responsibilities                                   | Collaborators |
+|----------------------------------------------------|---------------|
+| Define a callback method for successful fetching of an attendee | Attendee      |
+| Define a callback method for handling errors during attendee fetching | Exception     |
+
+
+## **AttendeeUpdateCallback**
+
+| Responsibilities                                       | Collaborators |
+|--------------------------------------------------------|---------------|
+| Define a callback method for successful attendee update |               |
+| Define a callback method for handling errors during attendee update | Exception     |
+
+
+## **Capture**
+
+| Responsibilities                                      | Collaborators                  |
+|-------------------------------------------------------|--------------------------------|
+| Extend `CaptureActivity` class for barcode scanning. | CaptureActivity                |
+
 
 
 ## **EditEventFragment**
@@ -145,7 +176,8 @@
 | Set up navigation for the main activity  | NavController |
 | Initialize the navigation controller     | NavHostFragment |
 | Load the navigation host fragment layout | AppCompatActivity |
-| Create the main activity                 |              |
+| Create the main activity                 | SplashScreen             |
+|Handling displaying the splash screen at start up |     |
 
 
 ## **ProfileFragment**
@@ -166,6 +198,12 @@
 | Generate QR code from event ID                          | QRCodeWriter, BitMatrix        |
 | Convert Bitmap to byte array for storage or transmission| ByteArrayOutputStream, Bitmap |
 
+## **QrScannerController**
+
+| Responsibilities                                                  | Collaborators        |
+|-------------------------------------------------------------------|----------------------|
+| Handle QR code scanning                                           | ScanOptions          |
+| Add events using QR codes or perform check-ins                    |                      |
 
 ## **RoleSelectFragment**
 | Responsibilities                                 | Collaborators                 |
