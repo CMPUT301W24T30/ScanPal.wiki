@@ -12,4 +12,4 @@ Administrator Flow:
 
 Figma Flow Demo:
 
-https://www.figma.com/proto/UTgeqp3DxqcTiPXLbzzMFH/ScanPal?type=design&node-id=698-1056&t=moVsGtj6Q7PCpo4M-0&scaling=scale-down&page-id=1669%3A162202&starting-point-node-id=698%3A1056
+[Figma Flow Demo](https://www.figma.com/proto/UTgeqp3DxqcTiPXLbzzMFH/ScanPal?type=design&node-id=698-1056&t=moVsGtj6Q7PCpo4M-0&scaling=scale-down&page-id=1669%3A162202&starting-point-node-id=698%3A1056)
