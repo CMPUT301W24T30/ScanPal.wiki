@@ -18,4 +18,4 @@
 + Jeff Working on Event related stuff and geo-location
 + Advi Qr stuff?
 + Max checking user check in stuff, and limiting attendees
-+ Nandan Program Organization and revising tickets
++ Nandan Program Organization and revising tickets, implementing 'auto' login, so we don't have to keep remaking user
