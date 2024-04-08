@@ -10,6 +10,7 @@ We are creating an event management system where attendees check in using QR cod
 |sahi2 | adviislam10 |
 | jweston | rustyRustacean |
 | nandan | Nandan-18 |
+| ltravis | Logan9312 |
 | sclemen1 | Sundance636 |
 | yifeng15 | yifeng15 |
 
