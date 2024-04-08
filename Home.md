@@ -11,14 +11,14 @@ We are creating an event management system where attendees check in using QR cod
 </div>
 
 ## Members
-| CCID| Github Username|
+| CCID| Github Username| Name
 |------------------|---------------|
-|sahi2 | adviislam10 |
-| jweston | rustyRustacean |
-| nandan | Nandan-18 |
-| ltravis | Logan9312 |
-| sclemen1 | Sundance636 |
-| yifeng15 | yifeng15 |
+|sahi2 | adviislam10 | Advi
+| jweston | rustyRustacean | Jeff
+| nandan | Nandan-18 | Nandan
+| ltravis | Logan9312 | Logan
+| sclemen1 | Sundance636 | Sunday
+| yifeng15 | yifeng15 | Yifeng
 
 ## Meetings
 - [Meeting 1](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-1:-Feb-10th)
