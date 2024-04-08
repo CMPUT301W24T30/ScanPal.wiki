@@ -1,1 +1,1 @@
-![](https://cdn.discordapp.com/attachments/1207778698938417252/1215795527753404536/uml.png?ex=6622f6d2&is=661081d2&hm=f438c2ea0687e560386c564944365c8735d17e9ac68041c3f679fb7f4ed1d304&)
+![](https://raw.githubusercontent.com/wiki/rustyRustacean/ScanPal/part3uml.png)
