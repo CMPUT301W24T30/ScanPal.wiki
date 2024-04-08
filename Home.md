@@ -1,16 +1,16 @@
-## Welcome to the ScanPal wiki!
+# Welcome to the ScanPal wiki!
 
-**Project Project Description**
+### Project Project Description
 
 We are creating an event management system where attendees check in using QR codes on their mobile devices. Organizers can track attendance, manage event details, and send notifications.
 
-**Project Demo**
+### Project Demo
 
 <div align="center">
   <a href="https://www.youtube.com/watch?v=dmA5Nl-ztyk"><img src="https://img.youtube.com/vi/dmA5Nl-ztyk/0.jpg" alt="ScanPal Demo Video"></a>
 </div>
 
-# **Members:**
+## Members
 | CCID| Github Username|
 |------------------|---------------|
 |sahi2 | adviislam10 |
@@ -20,7 +20,7 @@ We are creating an event management system where attendees check in using QR cod
 | sclemen1 | Sundance636 |
 | yifeng15 | yifeng15 |
 
-# Meetings:
+## Meetings
 - [Meeting 1](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-1:-Feb-10th)
 - [Meeting 2](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-2:-Feb-13th)
 - [Meeting 3](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-3:-Feb-13th)
@@ -30,7 +30,7 @@ We are creating an event management system where attendees check in using QR cod
 - [Meeting 7](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-7:-Mar-16th,-2024)
 - [Meeting 8](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-8:-Mar-26th,-2024)
 
-# Project Milestones
+## Project Milestones
 + Part 1:
     + [team.txt](https://github.com/CMPUT301W24T30/ScanPal/blob/main/doc/team.txt)
 + Part 2:
