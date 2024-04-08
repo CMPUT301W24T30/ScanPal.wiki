@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/wiki/rustyRustacean/ScanPal/part3uml.png)
+![](https://github.com/CMPUT301W24T30/ScanPal/blob/main/part3uml.png)
