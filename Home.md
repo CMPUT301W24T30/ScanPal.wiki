@@ -44,4 +44,5 @@ We are creating an event management system where attendees check in using QR cod
     + [UML Diagram](https://github.com/CMPUT301W24T30/ScanPal/wiki/Part-3-UML-Diagram)
 + Part 4:
     + [UML Diagram](https://github.com/CMPUT301W24T30/ScanPal/wiki/Part-4-UML-Diagram)
+    + [User Interface Mock up and Storyboard Sequence](https://github.com/CMPUT301W24T30/ScanPal/wiki/Figma-UI-Mockup)
 
