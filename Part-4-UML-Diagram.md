@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301W24T30/ScanPal/blob/main/part4uml.jpg)
