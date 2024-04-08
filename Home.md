@@ -31,5 +31,7 @@ We are creating an event management system where attendees check in using QR cod
     + [Halfway Product Backlog](https://github.com/orgs/CMPUT301W24T30/projects/1)
     + [User Interface Mock up and Storyboard Sequence](https://github.com/CMPUT301W24T30/ScanPal/wiki/Figma-Mockups-and-StoryBoard)
     + [Object-Oriented Analysis (CRC Cards)](https://github.com/CMPUT301W24T30/ScanPal/wiki/CRC-Cards-(Part-3))
-    + [UML Diagram](https://github.com/CMPUT301W24T30/ScanPal/wiki/UML-Diagram)
+    + [UML Diagram](https://github.com/CMPUT301W24T30/ScanPal/wiki/Part-3-UML-Diagram)
++ Part 4:
+    + [UML Diagram](https://github.com/CMPUT301W24T30/ScanPal/wiki/Part-4-UML-Diagram)
 
