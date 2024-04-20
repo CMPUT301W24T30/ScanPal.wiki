@@ -23,7 +23,7 @@ We are creating an event management system where attendees check in using QR cod
 ## Meetings
 - [Meeting 1](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-1-%E2%80%90-Feb-10th-%E2%80%90-2024)
 - [Meeting 2](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-2-%E2%80%90-Feb-13th-%E2%80%90-2024)
-- [Meeting 3](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-3-%E2%80%90-Feb-16th-%E2%80%90-2024)
+- [Meeting 3](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-3-%E2%80%90-Feb-14th-%E2%80%90-2024)
 - [Meeting 4](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-4-%E2%80%90-Feb-20th-%E2%80%90-2024)
 - [Meeting 5](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-5-%E2%80%90-Mar-06th-%E2%80%90-2024)
 - [Meeting 6](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-6-%E2%80%90-Mar-12th-%E2%80%90-2024)
