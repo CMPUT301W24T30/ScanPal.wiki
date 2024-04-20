@@ -21,13 +21,13 @@ We are creating an event management system where attendees check in using QR cod
 | yifeng15 | yifeng15 | Yifeng |
 
 ## Meetings
-- [Meeting 1](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-1:-Feb-10th)
-- [Meeting 2](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-2:-Feb-13th)
-- [Meeting 3](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-3:-Feb-13th)
-- [Meeting 4](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-4:-Feb-20th,-2024)
-- [Meeting 5](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-5:-Mar-6th,-2024)
-- [Meeting 6](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-6:-Mar-12th,-2024)
-- [Meeting 7](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-7:-Mar-16th,-2024)
+- [Meeting 1](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-1-%E2%80%90-Feb-10th-%E2%80%90-2024)
+- [Meeting 2](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-2-%E2%80%90-Feb-13th-%E2%80%90-2024)
+- [Meeting 3](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-3-%E2%80%90-Feb-16th-%E2%80%90-2024)
+- [Meeting 4](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-4-%E2%80%90-Feb-20th-%E2%80%90-2024)
+- [Meeting 5](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-5-%E2%80%90-Mar-06th-%E2%80%90-2024)
+- [Meeting 6](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-6-%E2%80%90-Mar-12th-%E2%80%90-2024)
+- [Meeting 7](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-7-%E2%80%90-Mar-16th-%E2%80%90-2024)
 - [Meeting 8](https://github.com/CMPUT301W24T30/ScanPal/wiki/Meeting-Minutes-8-%E2%80%90-Mar-26th-%E2%80%90-2024)
 
 ## Project Milestones
