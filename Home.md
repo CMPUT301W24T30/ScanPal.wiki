@@ -6,9 +6,9 @@ We are creating an event management system where attendees check in using QR cod
 
 ### Project Demo
 
-<div align="center">
-  <a href="https://www.youtube.com/watch?v=dmA5Nl-ztyk"><img src="https://img.youtube.com/vi/dmA5Nl-ztyk/0.jpg" alt="ScanPal Demo Video"></a>
-</div>
+<a href="https://www.youtube.com/watch?v=dmA5Nl-ztyk">
+  <img src="https://github.com/CMPUT301W24T30/ScanPal/assets/69805659/f53a523d-fa8b-407c-9fe1-dba28051e76b" alt="ScanPal Demo Video">
+</a>
 
 ## Members
 | CCID| Github Username| Name |
